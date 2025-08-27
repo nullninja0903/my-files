@@ -85,7 +85,7 @@
                     headers: myHeaders,
                     body: raw,
                 };
-                fetch(`https://texttosqlquery.azurewebsites.net/query`, requestOptions)
+                fetch(`https://texttosql2.azurewebsites.net/query`, requestOptions)
                     .then(response => response.json())
                     .then(data => {
                         hideLoader();
